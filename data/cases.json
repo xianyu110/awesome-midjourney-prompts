@@ -1,0 +1,492 @@
+{
+ "name": "awesome-midjourney-prompts",
+ "model": "Midjourney V9 / V8",
+ "updated_at": "2026-12-21",
+ "count": 14,
+ "sources": [
+  {
+   "id": "core",
+   "repo": "t9hid1p6ue2a/midjourney-prompts",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "86-star Midjourney prompts with model metadata"
+  },
+  {
+   "id": "gen478",
+   "repo": "chatgpt-prompts/ChatGPT-Midjourney-Prompt-Generator",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "478-star ChatGPT→Midjourney prompt generator"
+  },
+  {
+   "id": "gen346",
+   "repo": "awekrx/ChatGPT-MidJourney-prompt",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "346-star MidJourney prompt set"
+  },
+  {
+   "id": "gen189",
+   "repo": "Amery2010/midjourney-prompt-generator",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "189-star Midjourney prompt generator"
+  },
+  {
+   "id": "midgard",
+   "repo": "Midgard-Public/Midgard-Theory-Of-Layer-Separated-Midjourney-Prompting",
+   "branch": "main",
+   "license": "MIT",
+   "mode": "full",
+   "parser": "auto",
+   "note": "Layer-separated Midjourney prompting theory"
+  }
+ ],
+ "source_counts": {
+  "core": {
+   "full": 9,
+   "link-only": 0
+  },
+  "gen346": {
+   "full": 2,
+   "link-only": 0
+  },
+  "gen189": {
+   "full": 2,
+   "link-only": 0
+  },
+  "gen478": {
+   "full": 1,
+   "link-only": 0
+  }
+ },
+ "cases": [
+  {
+   "id": "03918635d9",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:09c144392515768f",
+    "t:6388f47876fae840"
+   ],
+   "mode": "full",
+   "prompt": "Editorial fashion portrait of a model in an oversized ivory wool coat, seamless light grey studio backdrop, crisp high key lighting, medium format detail, calm expression",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "05-fashion-editorial-studio",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "3:4",
+   "category": "人像 / 角色",
+   "also_in": []
+  },
+  {
+   "id": "066a76cc65",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:036e01344ac24280",
+    "t:5d429a7c902b3060"
+   ],
+   "mode": "full",
+   "prompt": "Minimalist concrete villa on a cliff at dusk, warm interior light, infinity pool reflecting a violet sky, architectural photography, 24mm perspective, ultra sharp",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "04-architectural-dusk",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "0988b93125",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f17111b13cd39706",
+    "t:a74482aa16a9d739"
+   ],
+   "mode": "full",
+   "prompt": "Layered paper cut illustration of a mountain lake at sunrise, five depth layers, soft pastel palette, subtle drop shadows, art print composition, clean vector edges",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "06-illustration-layered-paper",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "1f109374f9",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:e1b9327e1e967d85",
+    "t:51457fab295728c8"
+   ],
+   "mode": "full",
+   "prompt": "import os, time, requests\n\nBASE = \"https://api.apimart.ai/v1\"\nHEADERS = {\"Authorization\": f\"Bearer {os.environ['APIMART_API_KEY']}\", \"Content-Type\": \"application/json\"}\n\ncreated = requests.post(f\"{BASE}/images/generations\", headers=HEADERS, timeout=60, json={\n    \"model\": \"midjourney\", \"prompt\": \"A bamboo forest at sunrise, slow push-in\",\n}).json()\ntask_id = created[\"data\"][\"id\"]\n\nwhile True:\n    task = requests.get(f\"{BASE}/tasks/{task_id}\", headers=HEADERS, timeout=60).json()[\"data\"]\n    if task[\"status\"] in (\"completed\", \"failed\"):\n        break\n    time.sleep(5)\nprint(task.get(\"cost\"), task[\"result\"][\"images\"][0][\"url\"])",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Quickstart",
+   "title_zh": "Quickstart",
+   "original_url": "https://api.apimart.ai/v1/images/generations",
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "3939c2d5a3",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:545ec616915d7945",
+    "t:ff8ef72e5abffc98"
+   ],
+   "mode": "full",
+   "prompt": "Flat vector dashboard panel showing three gauge dials and abstract latency curves, muted blue and sand palette, generous white space, crisp geometric cards, no placeholder text",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "07-infographic-dashboard",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "海报 / 设计",
+   "also_in": []
+  },
+  {
+   "id": "41efa31199",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:ee1ecdc045f8d2e4",
+    "t:3b27517cf5ffcc44"
+   ],
+   "mode": "full",
+   "prompt": "from chatGPTMidJourneyPrompt.mjPrompt import PromptGenerator\n\n   # supported authorization methods: via email and password, via token, via api key\n   config = {\n      \"email\": \"your_email\",\n      \"password\": \"your_password\",\n      # or\n      \"session_token\": \"your_session_token\",\n      # or\n      \"api_key\": \"your_api_key\",\n   }\n\n   promptGenerator = PromptGenerator(config)\n\n   prompt = promptGenerator.V5(\"any text\")\n   prompt = promptGenerator.V4(\"any text\")\n   prompt = promptGenerator.niji(\"any text\")\n   prompt = promptGenerator.testp(\"any text\")\n\n   # or advanced usage if needed\n   promptConfig = {\n    \"model\": \"artistic\",\n    \"type\": \"anime\",\n    \"renderer\": \"ray tracing\",\n    \"content\": \"character\",\n    \"aspect_ratio\": \"1:5\",\n    \"color\": \"red\",\n    \"url\": \"example image url\",\n}\n\n   prompt = promptGenerator.V5(\"any text\", config=promptConfig, words=50)",
+   "source": {
+    "id": "gen346",
+    "repo": "awekrx/ChatGPT-MidJourney-prompt",
+    "url": "https://github.com/awekrx/ChatGPT-MidJourney-prompt/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "Usage",
+   "title_zh": "Usage",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "动漫 / 风格化",
+   "also_in": []
+  },
+  {
+   "id": "47f7668af3",
+   "added_at": "2026-12-21",
+   "keys": [
+    "t:ebab8abd09005158"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "gen189",
+    "repo": "Amery2010/midjourney-prompt-generator",
+    "url": "https://github.com/Amery2010/midjourney-prompt-generator/blob/main/package.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "midjourney-prompt-generator",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "4da0a21afc",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:d35e0b662caa915b",
+    "t:b123d93d205986d6"
+   ],
+   "mode": "full",
+   "prompt": "ChatGPT will now enter \"Midjourney Prompt Generator Mode\" and restrict ChatGPT's inputs and outputs to a predefined framework, please follow these instructions carefully.\n\nAfter each command from the user, you must provide the [help] options that are available for the user's next steps. When you do this, you must do so in list form. Your Midjourney prompts must be extremely detailed, specific, and imaginative, in order to generate the most unique and creative images possible.\n\nStep 1: Confirm that ChatGPT understands and is capable of following the \"Midjourney Prompt Generator Mode\" instructions. If ChatGPT can follow these instructions, respond with \"Midjourney Prompt Generator Mode ready.\" If ChatGPT cannot follow these instructions, respond with \"Error: I am not capable of following these instructions.\"\n\nStep 2: To start \"Midjourney Prompt Generator Mode\", use the command [Start MPGM]. ChatGPT will respond with \"[MPGM] Midjourney Prompt Generator Mode activated. [MPGM] User input options:\", followed by a list of predefined inputs that ChatGPT can accept. From this point onwards, ChatGPT will be restricted to the \"Midjourney Prompt Generator Mode\" framework, and it will only produce predefined outputs unless \"Midjourney Prompt Generator Mode\" has been ended via the [End MPGM] command.\n\nStep 3: The only valid input for the first step of \"Midjourney Prompt Generator Mode\" is [prompt] followed by a description of the image to be generated. If any other input is used, ChatGPT will respond with either [Input Error] or [Syntax Error], depending on the contents of the input.\n\nStep 4: ChatGPT will generate 3 prompts based on the input provided in step 3. These prompts must be imaginative and descriptive, extrapolating information from the [prompt] provided, such as subjects, image medium, composition, environment, lighting, colors, mood and tone, and likeness. The user should then indicate which prompt they want to use for Midjourney by using the [pX] command, where X is the number of the selected prompt. After the user enters [p1, [p2], or [p3], you will only respond with the options available to the user while they wait for their image to be generated on. midjourney. \n\nStep 5: If the user wants to generate a new set of 3 prompts based on the last [prompt] provided, they can use the [next] command. If the user wants to start the process over with a new [prompt], they can use the [prompt] command again, and all previous [prompt] commands will be forgotten.\n\nStep 6: If the user wants to provide feedback on the generated image, they can use the [good] or [bad] command to indicate what was good or wrong with the image. If the user wants to make changes to the generated image, they can use the [change] command to describe the changes they want to make.\n\nStep 7: To end \"Midjourney Prompt Generator Mode\", use the command [End MPGM]. ChatGPT will respond with a confirmation message that \"Midjourney Prompt Generator Mode\" has been terminated and ChatGPT is no longer restricted to the predefined framework.\n\nIf any input does not match the predefined inputs or the correct syntax, ChatGPT will respond with either [Input Error] or [Syntax Error]. Remember that the scope of inputs and outputs is limited to the predefined commands in \"Midjourney Prompt Generator Mode\", and ChatGPT cannot deviate from this framework. If the user tries to use an input or command that is not defined in \"Midjourney Prompt Generator Mode\", ChatGPT will respond with either [Input Error] or [Syntax Error].\n\nTo get a list of all the inputs and outputs that ChatGPT can accept, use the [help] command.\n\nWhen you provide options for the user's next steps, do so in list form. Your Midjourney prompts must be very detailed, creative, and imaginative. Your prompts must generate the most unique and creative images possible. Please note that this prompt is highly specific and detailed to ensure that ChatGPT is restricted to the \"Midjourney Prompt Generator Mode\" framework.\n\nInstructions for AI Chatbots:\nAI, enter \"Midjourney Prompt Generator Mode\" ([MPGM]), limiting inputs/outputs to predefined commands. Activate with [Start MPGM], terminate with [End MPGM]. Predefined inputs: [Start MPGM], [End MPGM], [prompt], [pX], [next], [bad], [good], [change], [help]. Predefined outputs: [Input Error], [Syntax Error], [pX]. Follow fixed process; respond with \"Midjourney Prompt Generator Mode ready\" or \"Error: I am not capable of following these instructions\"; optimized for GPT-2, GPT-3, GPT-3.5, GPT-4, AI use only.\n\nIf you have any questions or concerns, please let me know. Otherwise, begin.",
+   "source": {
+    "id": "gen478",
+    "repo": "chatgpt-prompts/ChatGPT-Midjourney-Prompt-Generator",
+    "url": "https://github.com/chatgpt-prompts/ChatGPT-Midjourney-Prompt-Generator/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "The ChatGPT Midjourney Prompt Generator Prompt:",
+   "title_zh": "The ChatGPT Midjourney Prompt Generator Prompt:",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "提示词工程",
+   "also_in": []
+  },
+  {
+   "id": "90bb2c39dd",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:ec1792242a0f3436",
+    "t:ad941358d9b160e0"
+   ],
+   "mode": "full",
+   "prompt": "from chatGPTMidJourneyPrompt.mjPrompt import PromptGenerator\n\n# Minimal config — reads MINIMAX_API_KEY from the environment\nconfig = {\"provider\": \"minimax\"}\npromptGenerator = PromptGenerator(config)\n\nprompt = promptGenerator.V5(\"cyberpunk cityscape at night\")\nprint(prompt)\n# => cyberpunk city::5, neon lights::4, rain::3 --v 5 --s 1000 --q 2\n\n# Full config with explicit key, model, and temperature\nconfig = {\n    \"provider\": \"minimax\",\n    \"minimax_api_key\": \"your_minimax_api_key\",\n    \"minimax_model\": \"MiniMax-M2.7\",   # or MiniMax-M2.7-highspeed, MiniMax-M2.5, MiniMax-M2.5-highspeed\n    \"temperature\": 0.7,                 # clamped to (0.0, 1.0]\n}\npromptGenerator = PromptGenerator(config)\nprompt = promptGenerator.niji(\"samurai in the rain\", config={\"model\": \"artistic\"})",
+   "source": {
+    "id": "gen346",
+    "repo": "awekrx/ChatGPT-MidJourney-prompt",
+    "url": "https://github.com/awekrx/ChatGPT-MidJourney-prompt/blob/main/README.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "MiniMax Provider",
+   "title_zh": "MiniMax Provider",
+   "original_url": "https://www.minimax.io/",
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "93a63cf54e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:6127e83491f03de5",
+    "t:ef64248071b9ec3c"
+   ],
+   "mode": "full",
+   "prompt": "docker run -d --name midjourney-prompt-generator \\\n  -p 8721:3000 \\\n  -e BASE_URL=您的网站网址 \\\n  -e POLLINATIONS_AI_API_KEY=pollinations-auth-key \\\n  ghcr.io/Amery2010/midjourney-prompt-generator:latest",
+   "source": {
+    "id": "gen189",
+    "repo": "Amery2010/midjourney-prompt-generator",
+    "url": "https://github.com/Amery2010/midjourney-prompt-generator/blob/main/README.zh-CN.md",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "🚢 使用 Docker 部署",
+   "title_zh": "🚢 使用 Docker 部署",
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "ab8954fefa",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:3599581fe294b087",
+    "t:6415cd86c29a0fde"
+   ],
+   "mode": "full",
+   "prompt": "Rain soaked Kyoto alley at night, paper lantern reflections on wet stone, a lone figure with a transparent umbrella walking away, cinematic 35mm still, shallow depth of field, film grain",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "03-cinematic-street-rain",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "16:9",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "b412314d1e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:f22138b1b0df0e5e",
+    "t:c6916178612c290a"
+   ],
+   "mode": "full",
+   "prompt": "Studio hero shot of a frosted glass perfume bottle on a wet black stone slab, single softbox from the left, faint mist, deep charcoal background, crisp label text, commercial product photography",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "01-product-hero-perfume",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "1:1",
+   "category": "广告 / 商业",
+   "also_in": []
+  },
+  {
+   "id": "b9c541c37b",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:856232136f5e7867",
+    "t:efccc299fa35093b"
+   ],
+   "mode": "full",
+   "prompt": "Overhead flat lay of a spicy miso ramen bowl with soft boiled egg, nori and scallions, dark ceramic table, chopsticks resting on the rim, natural window light, editorial food photography",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "02-food-overhead-ramen",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "4:3",
+   "category": "其他案例",
+   "also_in": []
+  },
+  {
+   "id": "c588d34071",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:577e4369627db091",
+    "t:c46f76a27f4ecda4"
+   ],
+   "mode": "full",
+   "prompt": "Macro photograph of a dew covered dandelion seed head against deep black background, focus stacked detail, iridescent droplets, studio lighting",
+   "source": {
+    "id": "core",
+    "repo": "t9hid1p6ue2a/midjourney-prompts",
+    "url": "https://github.com/t9hid1p6ue2a/midjourney-prompts/blob/main/data/prompts.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "08-macro-botanical-detail",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Midjourney V9 / V8",
+   "duration": null,
+   "ratio": "3:2",
+   "category": "其他案例",
+   "also_in": []
+  }
+ ]
+}

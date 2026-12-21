@@ -1,0 +1,43 @@
+# Upstream sources for the Midjourney V9 / V8 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: core
+  repo: t9hid1p6ue2a/midjourney-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 86-star Midjourney prompts with model metadata
+
+- id: gen478
+  repo: chatgpt-prompts/ChatGPT-Midjourney-Prompt-Generator
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 478-star ChatGPT→Midjourney prompt generator
+
+- id: gen346
+  repo: awekrx/ChatGPT-MidJourney-prompt
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 346-star MidJourney prompt set
+
+- id: gen189
+  repo: Amery2010/midjourney-prompt-generator
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 189-star Midjourney prompt generator
+
+- id: midgard
+  repo: Midgard-Public/Midgard-Theory-Of-Layer-Separated-Midjourney-Prompting
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Layer-separated Midjourney prompting theory

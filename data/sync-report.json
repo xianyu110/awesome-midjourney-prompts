@@ -1,0 +1,31 @@
+{
+ "added": 5,
+ "total": 14,
+ "sources": {
+  "core": {
+   "status": "ok",
+   "parsed": 9,
+   "mode": "full"
+  },
+  "gen478": {
+   "status": "ok",
+   "parsed": 1,
+   "mode": "full"
+  },
+  "gen346": {
+   "status": "ok",
+   "parsed": 2,
+   "mode": "full"
+  },
+  "gen189": {
+   "status": "ok",
+   "parsed": 2,
+   "mode": "full"
+  },
+  "midgard": {
+   "status": "ok",
+   "parsed": 0,
+   "mode": "full"
+  }
+ }
+}
